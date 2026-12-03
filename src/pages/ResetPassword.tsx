@@ -80,7 +80,7 @@ export function ResetPassword() {
             <div className="inline-flex items-center justify-center w-20 h-20 bg-red-100 rounded-full mb-6 shadow-lg">
               <AlertCircle className="w-10 h-10 text-red-600" />
             </div>
-            <h1 className="text-3xl font-bold text-[#536A58] mb-3" style={{ fontFamily: 'Quicksand, serif' }}>
+            <h1 className="text-3xl font-bold text-[#536A58] mb-3">
               Lien invalide ou expiré
             </h1>
             <p className="text-gray-600 mb-8 font-light">
@@ -106,7 +106,7 @@ export function ResetPassword() {
             <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#CF9163] to-[#9C4614] rounded-full mb-4 shadow-lg">
               <Lock className="w-10 h-10 text-white" />
             </div>
-            <h1 className="text-3xl font-bold text-[#536A58]" style={{ fontFamily: 'Quicksand, serif' }}>
+            <h1 className="text-3xl font-bold text-[#536A58]">
               Nouveau mot de passe
             </h1>
             <p className="text-gray-600 mt-2 font-light">

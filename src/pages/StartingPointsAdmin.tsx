@@ -164,7 +164,7 @@ export function StartingPointsAdmin() {
     <AdminLayout>
       <div className="p-6 sm:p-8 max-w-4xl mx-auto">
         <div className="mb-8">
-          <h1 className="text-2xl sm:text-3xl font-bold text-[#536A58] mb-2" style={{ fontFamily: 'Quicksand, serif' }}>
+          <h1 className="text-2xl sm:text-3xl font-bold text-[#536A58] mb-2">
             Lieux de départ suggérés
           </h1>
           <p className="text-gray-500 text-sm font-light">

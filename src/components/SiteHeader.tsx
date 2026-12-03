@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
-import { NAV_LINKS, SITE } from '../lib/site';
+import { NAV_LINKS } from '../lib/site';
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -12,17 +12,11 @@ export function SiteHeader() {
   }, [location.pathname]);
 
   return (
-    <header className="bg-[#536A58]/95 backdrop-blur-md shadow-2xl sticky top-0 z-50">
+    <header className="bg-[#536A58] shadow-lg sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 lg:px-8 py-3 lg:py-4">
         <div className="flex items-center justify-between gap-3">
-          <Link to="/" className="flex items-center gap-3 min-w-0 group" aria-label="Accueil — Buvons les Laurentides">
-            <img src="/HORIZONTAL_SABLE.svg" alt="" className="h-10 lg:h-12 w-auto flex-shrink-0" />
-            <div className="min-w-0 hidden sm:block">
-              <p className="text-lg lg:text-xl font-extrabold text-white tracking-tight truncate leading-tight">
-                Buvons Les Laurentides
-              </p>
-              <p className="text-[#F5EDE5]/80 text-xs font-medium">{SITE.slogan}</p>
-            </div>
+          <Link to="/" className="flex items-center min-w-0 py-1" aria-label="Accueil — Buvons les Laurentides">
+            <img src="/logo-horizontal-sable.svg" alt="Buvons les Laurentides" className="h-11 lg:h-14 w-auto flex-shrink-0" />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-1" aria-label="Navigation principale">
@@ -31,7 +25,7 @@ export function SiteHeader() {
                 key={link.to}
                 to={link.to}
                 className={({ isActive }) =>
-                  `px-4 py-2 rounded-xl text-sm font-bold transition-colors ${
+                  `px-4 py-2 rounded-lg font-display uppercase tracking-wide text-[17px] font-semibold transition-colors ${
                     isActive ? 'bg-white text-[#536A58]' : 'text-white hover:bg-white/15'
                   }`
                 }
@@ -62,7 +56,7 @@ export function SiteHeader() {
                 to="/"
                 end
                 className={({ isActive }) =>
-                  `block px-4 py-3 rounded-xl font-bold ${isActive ? 'bg-white text-[#536A58]' : 'text-white hover:bg-white/10'}`
+                  `block px-4 py-3 rounded-lg font-display uppercase tracking-wide text-lg font-semibold ${isActive ? 'bg-white text-[#536A58]' : 'text-white hover:bg-white/10'}`
                 }
               >
                 Accueil
@@ -73,7 +67,7 @@ export function SiteHeader() {
                 <NavLink
                   to={link.to}
                   className={({ isActive }) =>
-                    `block px-4 py-3 rounded-xl font-bold ${isActive ? 'bg-white text-[#536A58]' : 'text-white hover:bg-white/10'}`
+                    `block px-4 py-3 rounded-lg font-display uppercase tracking-wide text-lg font-semibold ${isActive ? 'bg-white text-[#536A58]' : 'text-white hover:bg-white/10'}`
                   }
                 >
                   {link.label}

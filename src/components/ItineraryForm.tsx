@@ -256,7 +256,7 @@ export function ItineraryForm({ onSubmit, isLoading }: ItineraryFormProps) {
     <form id={formId} onSubmit={handleSubmit} className="bg-white rounded-2xl shadow-xl border border-[#536A58]/10 overflow-hidden">
       {/* Header */}
       <div className="px-5 pt-8 pb-6 lg:px-8 lg:pt-10 text-center">
-        <h2 className="text-2xl lg:text-4xl font-bold text-[#536A58] mb-2" style={{ fontFamily: 'Quicksand, serif' }}>
+        <h2 className="text-2xl lg:text-4xl font-bold text-[#536A58] mb-2">
           Trinquons à notre région
         </h2>
         <p className="text-gray-500 font-light text-sm lg:text-base">

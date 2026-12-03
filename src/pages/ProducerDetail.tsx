@@ -159,7 +159,7 @@ export function ProducerDetail() {
                 className="shadow-lg"
               />
               <div className="flex-1 min-w-0">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-2" style={{ fontFamily: 'Quicksand, serif' }}>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-2">
                   {producer.name}
                 </h2>
                 {producer.city && (
@@ -214,7 +214,7 @@ export function ProducerDetail() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
               <div className="space-y-6">
                 <div>
-                  <h3 className="text-xl font-bold text-[#536A58] mb-4 flex items-center gap-2" style={{ fontFamily: 'Quicksand, serif' }}>
+                  <h3 className="text-xl font-bold text-[#536A58] mb-4 flex items-center gap-2">
                     <MapPin className="w-5 h-5 text-[#CF9163]" />
                     Localisation
                   </h3>
@@ -237,7 +237,7 @@ export function ProducerDetail() {
 
                 {producer.description && (
                   <div>
-                    <h3 className="text-xl font-bold text-[#536A58] mb-3" style={{ fontFamily: 'Quicksand, serif' }}>
+                    <h3 className="text-xl font-bold text-[#536A58] mb-3">
                       Description
                     </h3>
                     <ReadMore
@@ -274,7 +274,7 @@ export function ProducerDetail() {
               </div>
 
               <div>
-                <h3 className="text-xl font-bold text-[#536A58] mb-4 flex items-center gap-2" style={{ fontFamily: 'Quicksand, serif' }}>
+                <h3 className="text-xl font-bold text-[#536A58] mb-4 flex items-center gap-2">
                   <Clock className="w-5 h-5 text-[#CF9163]" />
                   Horaires d'ouverture
                 </h3>
@@ -298,7 +298,7 @@ export function ProducerDetail() {
 
             {producer.photos_etablissement && producer.photos_etablissement.length > 0 && (
               <div>
-                <h3 className="text-xl font-bold text-[#536A58] mb-4 flex items-center gap-2" style={{ fontFamily: 'Quicksand, serif' }}>
+                <h3 className="text-xl font-bold text-[#536A58] mb-4 flex items-center gap-2">
                   <Camera className="w-5 h-5 text-[#CF9163]" />
                   Photos de l'établissement
                 </h3>
@@ -321,7 +321,7 @@ export function ProducerDetail() {
 
             {producer.photos_produits && producer.photos_produits.length > 0 && (
               <div>
-                <h3 className="text-xl font-bold text-[#536A58] mb-4 flex items-center gap-2" style={{ fontFamily: 'Quicksand, serif' }}>
+                <h3 className="text-xl font-bold text-[#536A58] mb-4 flex items-center gap-2">
                   <Package className="w-5 h-5 text-[#CF9163]" />
                   Photos des produits
                 </h3>

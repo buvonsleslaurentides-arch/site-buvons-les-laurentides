@@ -58,7 +58,7 @@ export function AdminLogin() {
             <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#CF9163] to-[#9C4614] rounded-full mb-4 shadow-lg">
               <Lock className="w-10 h-10 text-white" />
             </div>
-            <h1 className="text-3xl font-bold text-[#536A58]" style={{ fontFamily: 'Quicksand, serif' }}>
+            <h1 className="text-3xl font-bold text-[#536A58]">
               {showForgotPassword ? 'Mot de passe oublié' : 'Administration'}
             </h1>
             <p className="text-gray-600 mt-2 font-light">

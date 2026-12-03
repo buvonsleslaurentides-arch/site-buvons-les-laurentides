@@ -191,7 +191,7 @@ export function SuggestItinerary() {
             <Link to="/" className="flex items-center gap-4">
               <img src="/HORIZONTAL_SABLE.svg" alt="Buvons Les Laurentides" className="h-16 w-auto" />
               <div>
-                <h1 className="text-3xl font-bold text-white tracking-tight" style={{ fontFamily: 'Quicksand, serif' }}>
+                <h1 className="text-3xl font-bold text-white tracking-tight">
                   Buvons Les Laurentides
                 </h1>
                 <p className="text-[#F5EDE5] mt-1 text-sm font-light">
@@ -239,7 +239,7 @@ export function SuggestItinerary() {
             <div className="flex items-center gap-4 mb-8">
               <Calendar className="w-12 h-12 text-[#CF9163]" />
               <div>
-                <h2 className="text-4xl font-bold text-[#536A58]" style={{ fontFamily: 'Quicksand, serif' }}>
+                <h2 className="text-4xl font-bold text-[#536A58]">
                   Suggestion d'itinéraire
                 </h2>
                 <p className="text-gray-600 mt-2 font-light">
@@ -448,7 +448,7 @@ export function SuggestItinerary() {
             <div className="bg-white rounded-3xl shadow-2xl p-10 border border-[#536A58]/10">
               <div className="flex items-center justify-between mb-8">
                 <div>
-                  <h2 className="text-4xl font-bold text-[#536A58] capitalize" style={{ fontFamily: 'Quicksand, serif' }}>
+                  <h2 className="text-4xl font-bold text-[#536A58] capitalize">
                     {result.dayOfWeek && result.date ? (
                       <>
                         {result.dayOfWeek} {(() => {
@@ -517,7 +517,7 @@ export function SuggestItinerary() {
             {result.producers.length > 0 && (
               <div className="bg-white rounded-3xl shadow-2xl overflow-hidden border border-[#536A58]/10">
                 <div className="bg-gradient-to-r from-[#536A58] to-[#4B5A43] text-white p-8">
-                  <h3 className="text-3xl font-bold" style={{ fontFamily: 'Quicksand, serif' }}>
+                  <h3 className="text-3xl font-bold">
                     Votre itinéraire suggéré
                   </h3>
                 </div>
@@ -541,7 +541,7 @@ export function SuggestItinerary() {
                           <div className="flex-1">
                             <div className="mb-4">
                               <div className="flex items-center gap-3 flex-wrap">
-                                <h4 className="text-2xl font-bold text-[#536A58]" style={{ fontFamily: 'Quicksand, serif' }}>
+                                <h4 className="text-2xl font-bold text-[#536A58]">
                                   {producer.name}
                                 </h4>
                                 {producer.isMealStop && (
@@ -680,7 +680,7 @@ export function SuggestItinerary() {
             {result.producers.length === 0 && (
               <div className="bg-white rounded-3xl shadow-2xl p-16 text-center border border-[#536A58]/10">
                 <AlertCircle className="w-20 h-20 text-gray-400 mx-auto mb-6" />
-                <p className="text-2xl text-gray-600 font-light mb-4" style={{ fontFamily: 'Quicksand, serif' }}>
+                <p className="text-2xl text-gray-600 font-light mb-4">
                   Aucun producteur disponible
                 </p>
                 <p className="text-gray-500 font-light">

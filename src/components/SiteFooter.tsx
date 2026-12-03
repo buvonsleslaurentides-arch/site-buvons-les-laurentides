@@ -4,20 +4,22 @@ import { NAV_LINKS, SITE } from '../lib/site';
 
 export function SiteFooter() {
   return (
-    <footer className="bg-[#536A58] text-white">
-      <div className="max-w-7xl mx-auto px-4 lg:px-8 py-10 lg:py-14">
+    <footer className="relative overflow-hidden bg-[#4B5A43] text-white">
+      <div aria-hidden="true" className="absolute inset-0 topo-sable opacity-[0.07] pointer-events-none" />
+      <div className="relative max-w-7xl mx-auto px-4 lg:px-8 py-10 lg:py-14">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
-            <img src="/VERTICAL_SABLE.svg" alt="Buvons les Laurentides" className="h-28 w-auto mb-4" />
+            <img src="/logo-vertical-sable.svg" alt="Buvons les Laurentides" className="h-32 w-auto mb-5" />
             <p className="text-white/80 text-sm leading-relaxed">
               L'association des producteurs de boissons des Laurentides.
               Derrière chaque verre, un producteur passionné.
             </p>
-            <p className="text-[#CF9163] font-bold mt-3">{SITE.hashtag}</p>
+            <p className="font-display uppercase text-2xl font-bold text-[#CF9163] mt-4 tracking-wide">Trinquons à notre région&nbsp;!</p>
+            <p className="text-white/70 text-sm mt-1">{SITE.hashtag}</p>
           </div>
 
           <nav aria-label="Pied de page">
-            <p className="font-extrabold mb-3">Explorer</p>
+            <p className="font-display uppercase text-xl font-bold tracking-wide mb-3">Explorer</p>
             <ul className="space-y-2 text-sm">
               <li><Link to="/" className="text-white/80 hover:text-white">Accueil</Link></li>
               {NAV_LINKS.map(l => (
@@ -29,7 +31,7 @@ export function SiteFooter() {
           </nav>
 
           <div>
-            <p className="font-extrabold mb-3">Nous joindre</p>
+            <p className="font-display uppercase text-xl font-bold tracking-wide mb-3">Nous joindre</p>
             <ul className="space-y-2.5 text-sm text-white/80">
               <li className="flex gap-2">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />

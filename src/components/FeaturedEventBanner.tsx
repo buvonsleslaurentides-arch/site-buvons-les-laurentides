@@ -27,10 +27,10 @@ export function FeaturedEventBanner() {
           </div>
         )}
         <div className="flex-1 p-5 sm:p-7">
-          <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#9C4614]">
+          <p className="inline-flex items-center gap-2 font-display text-base font-bold uppercase tracking-wider text-[#9C4614]">
             <Megaphone className="w-4 h-4" /> À l'affiche
           </p>
-          <h2 className="mt-1.5 text-xl sm:text-2xl font-extrabold text-[#536A58]">{event.titre}</h2>
+          <h2 className="mt-1 text-2xl sm:text-3xl font-bold text-[#536A58]">{event.titre}</h2>
           <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm text-gray-600">
             {event.date_debut && (
               <span className="inline-flex items-center gap-1.5">

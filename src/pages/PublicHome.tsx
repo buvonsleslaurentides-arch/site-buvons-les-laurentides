@@ -58,7 +58,7 @@ function ProducersMapSection() {
     <div ref={sectionRef} className="bg-[#F5EDE5] border-t border-[#536A58]/10">
       <div className="max-w-7xl mx-auto px-4 lg:px-8 py-10 lg:py-16">
         <div className="text-center mb-8">
-          <h2 className="text-2xl lg:text-3xl font-extrabold text-[#536A58]" style={{ fontFamily: 'Quicksand, serif' }}>
+          <h2 className="text-2xl lg:text-3xl font-extrabold text-[#536A58]">
             Nos producteurs sur la carte
           </h2>
           <p className="text-gray-500 mt-2 text-sm lg:text-base font-light">
@@ -167,10 +167,11 @@ export function PublicHome() {
           height: isMobile ? '200px' : '340px',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-[#536A58]/60 to-[#536A58]/40" />
+        <div className="absolute inset-0 bg-[#536A58]/[0.78]" />
+        <div aria-hidden="true" className="absolute inset-0 topo-sable opacity-[0.12]" />
         <div className="relative text-center px-4 max-w-3xl">
           <h2
-            className="font-extrabold text-white drop-shadow-2xl"
+            className="font-extrabold text-[#F5EDE5]"
             style={{
               fontSize: isMobile ? '2rem' : '3.75rem',
               lineHeight: 1.1,

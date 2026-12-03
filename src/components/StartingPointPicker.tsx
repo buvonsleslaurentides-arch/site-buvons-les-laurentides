@@ -521,7 +521,7 @@ export function StartingPointPicker({ value, onChange, error }: Props) {
               <div className="w-10 h-1 bg-gray-300 rounded-full" />
             </div>
             <div className="px-5 pb-2 flex items-center justify-between mb-2">
-              <h3 className="text-lg font-bold text-[#536A58]" style={{ fontFamily: 'Quicksand, serif' }}>
+              <h3 className="text-lg font-bold text-[#536A58]">
                 Lieux suggérés
               </h3>
               <button
