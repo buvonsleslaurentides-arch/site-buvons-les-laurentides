@@ -15,7 +15,7 @@ const POUR_QUI = [
 const INCLUS = [
   { icon: Beer, titre: 'Les produits d\'ici', texte: 'Une sélection de nos membres : bières, cidres, vins, spiritueux, et des options sans alcool.' },
   { icon: Users, titre: 'Le service', texte: 'Une équipe qui connaît ses produits et qui aime en parler. Service professionnel, sourire inclus.' },
-  { icon: Sparkles, titre: 'L\'ambiance', texte: 'Un décor chaleureux en bois qui attire l\'œil, et de l\'animation possible pour faire découvrir les saveurs de la région.' },
+  { icon: Sparkles, titre: 'L\'ambiance', texte: 'Une roulotte vintage qui attire l\'œil, et de l\'animation possible pour faire découvrir les saveurs de la région.' },
   { icon: MessageSquare, titre: 'Notre IPA sans alcool', texte: 'L\'association a sa propre West Coast IPA sans alcool. Parfaite pour le conducteur désigné… et pour les autres.' },
 ];
 
@@ -53,7 +53,7 @@ export function BuvettePage() {
               Le bar le plus local en ville. <span className="text-[#CF9163]">Et il roule.</span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-[#F5EDE5]/90 max-w-xl">
-              Notre roulotte aménagée en bois et nos kiosques intérieurs apportent les saveurs des Laurentides à vos
+              Notre roulotte vintage transformée en bar et nos kiosques intérieurs apportent les saveurs des Laurentides à vos
               festivals, fêtes municipales et événements d'entreprise. Une vitrine roulante du terroir d'ici!
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
@@ -105,7 +105,7 @@ export function BuvettePage() {
               {
                 icon: Truck, tag: 'Extérieur', titre: 'La Buvette mobile', img: IMAGES.buvetteService,
                 alt: 'La buvette mobile en service lors d\'un événement extérieur',
-                texte: 'Notre roulotte au design unique, chaleureusement aménagée en bois et équipée pour le service de boissons, se déplace partout dans la région.',
+                texte: 'Une roulotte vintage au look unique, transformée en bar et équipée pour le service de boissons, qui se déplace partout dans la région.',
                 points: ['Festivals et fêtes municipales', 'Marchés publics', 'Événements corporatifs extérieurs', 'Un décor qui attire les curieux comme les épicuriens'],
               },
               {
