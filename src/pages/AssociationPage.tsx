@@ -105,10 +105,10 @@ export function AssociationPage() {
             <div className="relative">
               <span className="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center"><Eye className="w-7 h-7 text-[#CF9163]" /></span>
               <p className="mt-6 font-display uppercase tracking-widest font-bold text-[#CF9163]">Notre vision</p>
-              <h2 className="mt-1 text-4xl sm:text-5xl font-extrabold">Des Laurentides qui n'ont rien à envier à personne</h2>
+              <h2 className="mt-1 text-4xl sm:text-5xl font-extrabold">Des Laurentides reconnues, et même enviées</h2>
               <p className="mt-4 text-lg text-[#F5EDE5]/90">
-                Faire des Laurentides un territoire reconnu pour la qualité et l'excellence de ses producteurs, à la
-                hauteur de n'importe quelle autre région.
+                Faire des Laurentides un territoire reconnu, et même envié, pour la qualité de ses produits et
+                l'excellence de ses producteurs.
               </p>
             </div>
           </article>
