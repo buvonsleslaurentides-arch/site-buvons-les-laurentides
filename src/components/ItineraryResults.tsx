@@ -334,7 +334,7 @@ function TourismeCTA() {
       <div className="flex flex-col md:flex-row items-center gap-6 p-8 lg:p-10">
         <div className="flex-shrink-0">
           <img
-            src="/Logo_LaurentidesFR_Noir.png"
+            src="/logo-tourisme-laurentides-cendres.png"
             alt="Tourisme Laurentides"
             className="h-14 lg:h-16 w-auto"
           />

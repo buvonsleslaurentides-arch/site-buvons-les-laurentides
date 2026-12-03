@@ -363,7 +363,7 @@ export function ProducersListPublic() {
             <div className="bg-[#F5EDE5] text-[#3C3C3C] rounded-3xl p-8 sm:p-10 shadow-2xl">
               <p className="font-display uppercase tracking-widest text-[#9C4614] font-bold">Un projet réalisé grâce au soutien de</p>
               <a href="https://www.laurentides.com/" target="_blank" rel="noopener noreferrer" className="block mt-5 hover:opacity-80 transition-opacity">
-                <img src="/Logo_LaurentidesFR_Noir.png" alt="Tourisme Laurentides" className="h-12 sm:h-14 w-auto" />
+                <img src="/logo-tourisme-laurentides-cendres.png" alt="Tourisme Laurentides" className="h-14 sm:h-16 w-auto" />
               </a>
               <p className="mt-5 text-gray-700">
                 Cet outil de découverte des producteurs et le planificateur de tournées ont vu le jour avec l'appui de

@@ -57,7 +57,7 @@ export function SiteFooter() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-8 mt-10 border-t border-white/10">
           <span className="text-white/60 text-sm font-bold">Réalisé grâce au soutien de</span>
           <a href="https://www.laurentides.com/" target="_blank" rel="noopener noreferrer" className="transition-opacity hover:opacity-70">
-            <img src="/Logo_LaurentidesFR_Noir.png" alt="Tourisme Laurentides" className="h-7 lg:h-9 brightness-0 invert opacity-80" />
+            <img src="/logo-tourisme-laurentides-sable.png" alt="Tourisme Laurentides" className="h-9 lg:h-11 w-auto opacity-90" />
           </a>
         </div>
         <div className="text-center text-xs text-white/50 mt-6 space-y-1">
