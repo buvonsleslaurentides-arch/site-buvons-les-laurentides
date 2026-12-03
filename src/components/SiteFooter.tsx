@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Mail, Phone, MapPin } from 'lucide-react';
+import { Facebook, Instagram, Mail, Phone } from 'lucide-react';
 import { FOOTER_LINKS, SITE } from '../lib/site';
 
 export function SiteFooter() {
@@ -32,10 +32,6 @@ export function SiteFooter() {
           <div>
             <p className="font-display uppercase text-xl font-bold tracking-wide mb-3">Nous joindre</p>
             <ul className="space-y-2.5 text-sm text-white/80">
-              <li className="flex gap-2">
-                <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span>{SITE.adresse}<br />{SITE.ville}</span>
-              </li>
               <li className="flex gap-2">
                 <Phone className="w-4 h-4 mt-0.5 flex-shrink-0" />
                 <a href={`tel:${SITE.telephone.replace(/\D/g, '')}`} className="hover:text-white">{SITE.telephone}</a>

@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Facebook, Instagram } from 'lucide-react';
+import { Mail, Phone, Facebook, Instagram } from 'lucide-react';
 import { SiteHeader } from '../components/SiteHeader';
 import { PageHero, usePageTitle } from '../components/PageHero';
 import { SITE } from '../lib/site';
@@ -9,10 +9,6 @@ export function ContactPage() {
   const cards = [
     { icon: Mail, titre: 'Courriel', texte: SITE.courriel, href: `mailto:${SITE.courriel}` },
     { icon: Phone, titre: 'Téléphone', texte: SITE.telephone, href: `tel:${SITE.telephone.replace(/\D/g, '')}` },
-    {
-      icon: MapPin, titre: 'Adresse', texte: `${SITE.adresse}, ${SITE.ville}`,
-      href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${SITE.adresse}, ${SITE.ville}`)}`,
-    },
   ];
 
   return (
@@ -21,7 +17,7 @@ export function ContactPage() {
       <PageHero titre="Nous joindre" sousTitre="Une question, un partenariat, un événement? On vous répond avec plaisir." />
 
       <main className="max-w-5xl mx-auto px-4 lg:px-8 py-10 lg:py-16">
-        <div className="grid gap-5 md:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2 max-w-3xl mx-auto">
           {cards.map(({ icon: Icon, titre, texte, href }) => (
             <a
               key={titre}
