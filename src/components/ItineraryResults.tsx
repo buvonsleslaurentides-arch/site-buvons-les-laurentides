@@ -209,7 +209,7 @@ function DesktopModal({ producer, index, onClose }: { producer: Producer; index:
 }
 
 function MapView({ producers, height = 320 }: { producers: Producer[]; height?: number }) {
-  const apiKey = import.meta.env.VITE_GOOGLE_MAPS_API_KEY as string;
+  const apiKey = ((import.meta.env.VITE_GOOGLE_MAPS_API_KEY as string) || '').trim().replace(/^=+/, '').replace(/^["']|["']$/g, '');
   if (!apiKey) return null;
 
   const valid = producers.filter(p => p.latitude && p.longitude);

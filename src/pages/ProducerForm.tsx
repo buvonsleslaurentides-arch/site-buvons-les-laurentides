@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { Save, X, MapPin, Loader2, Upload, ExternalLink, UtensilsCrossed, Camera, Package, Plus, Trash2 } from 'lucide-react';
-import { supabase } from '../lib/supabase';
+import { supabase, SUPABASE_URL } from '../lib/supabase';
 import { generateSlug } from '../lib/slug';
 import { PRODUCER_TYPES } from '../types';
 import { AdminLayout } from '../components/AdminLayout';
@@ -455,7 +455,7 @@ export function ProducerForm() {
                           />
                           {formData.logo_url && (
                             <a
-                              href={formData.logo_url.startsWith('http') ? formData.logo_url : `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/producer-logos/${formData.logo_url}`}
+                              href={formData.logo_url.startsWith('http') ? formData.logo_url : `${SUPABASE_URL}/storage/v1/object/public/producer-logos/${formData.logo_url}`}
                               target="_blank"
                               rel="noopener noreferrer"
                               className="flex items-center gap-1 px-3 py-2 text-sm bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-lg transition"

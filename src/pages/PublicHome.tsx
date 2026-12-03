@@ -6,7 +6,7 @@ import { ItineraryResults } from '../components/ItineraryResults';
 import { ProducersMap } from '../components/ProducersMap';
 import { ItineraryResponse, Producer } from '../types';
 import { useIsMobile } from '../hooks/useBreakpoint';
-import { supabase } from '../lib/supabase';
+import { supabase, SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 import { SiteHeader } from '../components/SiteHeader';
 import { FeaturedEventBanner } from '../components/FeaturedEventBanner';
 import { usePageTitle } from '../components/PageHero';
@@ -123,11 +123,11 @@ export function PublicHome() {
     setError(null);
 
     try {
-      const apiUrl = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/generate-itinerary`;
+      const apiUrl = `${SUPABASE_URL}/functions/v1/generate-itinerary`;
       const response = await fetch(apiUrl, {
         method: 'POST',
         headers: {
-          'Authorization': `Bearer ${import.meta.env.VITE_SUPABASE_ANON_KEY}`,
+          'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({

@@ -1,4 +1,4 @@
-import { supabase } from './supabase';
+import { supabase, SUPABASE_URL } from './supabase';
 
 export type EventStatut = 'brouillon' | 'publie' | 'archive';
 export type EventFormulaire = 'aucun' | 'concours_erable';
@@ -44,7 +44,7 @@ export const FORMULAIRE_LABELS: Record<EventFormulaire, string> = {
   concours_erable: 'Inscription au concours de bière à l\'érable',
 };
 
-const EVENT_IMAGES_URL = `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/event-images/`;
+const EVENT_IMAGES_URL = `${SUPABASE_URL}/storage/v1/object/public/event-images/`;
 
 export function eventImageSrc(url: string | null): string | null {
   if (!url) return null;

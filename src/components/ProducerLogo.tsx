@@ -1,4 +1,5 @@
 import { Building2 } from 'lucide-react';
+import { SUPABASE_URL } from '../lib/supabase';
 
 interface ProducerLogoProps {
   logoUrl: string | null;
@@ -7,7 +8,7 @@ interface ProducerLogoProps {
   className?: string;
 }
 
-const STORAGE_URL = `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/producer-logos/`;
+const STORAGE_URL = `${SUPABASE_URL}/storage/v1/object/public/producer-logos/`;
 
 export function ProducerLogo({ logoUrl, producerName, size = 'medium', className = '' }: ProducerLogoProps) {
   const sizeClasses = {

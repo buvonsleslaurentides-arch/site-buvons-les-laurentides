@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Lock, Calendar, MapPin, Download, ExternalLink, Navigation, Phone, AlertCircle, Clock, CalendarRange, Users, UtensilsCrossed, Stamp } from 'lucide-react';
 import { useGeolocation } from '../hooks/useGeolocation';
 import { ProducerLogo } from '../components/ProducerLogo';
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 
 interface Producer {
   id: string;
@@ -126,12 +127,12 @@ export function SuggestItinerary() {
     setError(null);
 
     try {
-      const apiUrl = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/suggest-itinerary`;
+      const apiUrl = `${SUPABASE_URL}/functions/v1/suggest-itinerary`;
 
       const response = await fetch(apiUrl, {
         method: 'POST',
         headers: {
-          'Authorization': `Bearer ${import.meta.env.VITE_SUPABASE_ANON_KEY}`,
+          'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({

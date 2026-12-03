@@ -77,7 +77,7 @@ export function ProducersMap({ producers, onProducerClick, centerOnUser }: Props
   const [isReady, setIsReady] = useState(false);
   const [loadError, setLoadError] = useState(false);
 
-  const apiKey = import.meta.env.VITE_GOOGLE_MAPS_API_KEY as string;
+  const apiKey = ((import.meta.env.VITE_GOOGLE_MAPS_API_KEY as string) || '').trim().replace(/^=+/, '').replace(/^["']|["']$/g, '');
 
   useEffect(() => {
     if (!apiKey) { setLoadError(true); return; }
