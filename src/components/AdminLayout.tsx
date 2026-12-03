@@ -1,7 +1,7 @@
 import { ReactNode, useEffect, useState } from 'react';
 import { supabase } from '../lib/supabase';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { Wine, LayoutDashboard, Users, LogOut, Home, MapPin, CalendarDays, Truck } from 'lucide-react';
+import { Wine, LayoutDashboard, Users, LogOut, Home, MapPin, CalendarDays, Inbox } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 import { signOut } from '../lib/auth';
 
@@ -89,8 +89,8 @@ export function AdminLayout({ children }: AdminLayoutProps) {
                 : 'text-gray-700 hover:bg-gray-50'
             }`}
           >
-            <Truck className="w-5 h-5" />
-            <span className="flex-1">Réservations buvette</span>
+            <Inbox className="w-5 h-5" />
+            <span className="flex-1">Demandes</span>
             {nouvelles > 0 && (
               <span className="min-w-[1.5rem] h-6 px-1.5 rounded-full bg-[#CF9163] text-white text-xs font-bold flex items-center justify-center">{nouvelles}</span>
             )}

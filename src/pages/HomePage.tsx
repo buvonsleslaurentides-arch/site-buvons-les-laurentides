@@ -134,7 +134,7 @@ export function HomePage() {
         <Link to="/association#membres" className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-[#536A58] hover:bg-[#4B5A43] text-white font-display uppercase text-xl font-bold tracking-wide transition-colors">
           Voir tous les membres
         </Link>
-        <Link to="/association#devenir-membre" className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl border-2 border-[#536A58] text-[#536A58] hover:bg-[#536A58] hover:text-white font-display uppercase text-xl font-bold tracking-wide transition-colors">
+        <Link to="/contact?sujet=Devenir%20membre#ecrire" className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl border-2 border-[#536A58] text-[#536A58] hover:bg-[#536A58] hover:text-white font-display uppercase text-xl font-bold tracking-wide transition-colors">
           <Handshake className="w-5 h-5" /> Devenir membre
         </Link>
       </div>

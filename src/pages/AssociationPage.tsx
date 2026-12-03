@@ -6,7 +6,6 @@ import {
 import { SiteHeader } from '../components/SiteHeader';
 import { usePageTitle } from '../components/PageHero';
 import { useProducers } from '../hooks/useProducers';
-import { SITE } from '../lib/site';
 
 const PARCOURS = [
   {
@@ -210,14 +209,14 @@ export function AssociationPage() {
               Devenez membre : visibilité sur la carte et dans le planificateur, participation au Passeport et aux
               événements, et un réseau de producteurs passionnés.
             </p>
-            <a
-              href={`mailto:${SITE.courriel}?subject=${encodeURIComponent('Devenir membre de Buvons les Laurentides')}`}
+            <Link
+              to="/contact?sujet=Devenir%20membre#ecrire"
               className="mt-8 inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#F5EDE5] text-[#9C4614] hover:bg-white font-display uppercase text-xl font-bold tracking-wide transition-colors"
             >
               <Mail className="w-5 h-5" /> Devenir membre
-            </a>
+            </Link>
             <p className="mt-6 text-sm text-white/75">
-              Partenaire, municipalité ou commanditaire? <Link to="/contact" className="underline underline-offset-2 font-semibold">Écrivez-nous</Link>, on aime les belles collaborations.
+              Partenaire, municipalité ou commanditaire? <Link to="/contact?sujet=Partenariat%20ou%20commandite#ecrire" className="underline underline-offset-2 font-semibold">Écrivez-nous</Link>, on aime les belles collaborations.
             </p>
           </div>
         </section>
