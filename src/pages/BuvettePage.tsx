@@ -32,7 +32,6 @@ const VUE = [
   'Fêtes de la Saint-Jean',
   'Foires gourmandes de Lac-Supérieur',
   'Parc national du Mont-Tremblant',
-  'CEPAC',
   'Buvette éphémère à l\'Usine Rolland',
   'Apéros de l\'Usine Rolland',
   'Hors-piste',
@@ -206,6 +205,9 @@ export function BuvettePage() {
                   {v}
                 </li>
               ))}
+              <li className="px-5 py-2.5 rounded-full border-2 border-dashed border-[#536A58] text-[#536A58] font-display uppercase font-bold tracking-wide text-lg hover:bg-[#CF9163] hover:border-[#CF9163] hover:text-white hover:rotate-2 transition-all">
+                Et bien d'autres!
+              </li>
             </ul>
           </div>
         </section>
