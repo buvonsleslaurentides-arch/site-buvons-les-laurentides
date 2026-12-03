@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Facebook, Instagram, Mail, Phone, MapPin } from 'lucide-react';
-import { NAV_LINKS, SITE } from '../lib/site';
+import { FOOTER_LINKS, SITE } from '../lib/site';
 
 export function SiteFooter() {
   return (
@@ -21,8 +21,7 @@ export function SiteFooter() {
           <nav aria-label="Pied de page">
             <p className="font-display uppercase text-xl font-bold tracking-wide mb-3">Explorer</p>
             <ul className="space-y-2 text-sm">
-              <li><Link to="/" className="text-white/80 hover:text-white">Accueil</Link></li>
-              {NAV_LINKS.map(l => (
+              {FOOTER_LINKS.map(l => (
                 <li key={l.to}>
                   <Link to={l.to} className="text-white/80 hover:text-white">{l.label}</Link>
                 </li>

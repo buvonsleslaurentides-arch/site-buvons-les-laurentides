@@ -184,7 +184,7 @@ export function ProducersListPublic() {
               </p>
             </div>
             <div className="relative flex flex-col gap-3">
-              <Link to="/" className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-[#536A58] hover:bg-[#4B5A43] text-white font-display uppercase text-xl font-bold tracking-wide shadow-lg transition-colors whitespace-nowrap">
+              <Link to="/planifier" className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-[#536A58] hover:bg-[#4B5A43] text-white font-display uppercase text-xl font-bold tracking-wide shadow-lg transition-colors whitespace-nowrap">
                 Planifier ma tournée
               </Link>
               <button onClick={surprise} className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/15 hover:bg-white hover:text-[#9C4614] border-2 border-white/70 font-display uppercase text-xl font-bold tracking-wide transition-colors whitespace-nowrap">

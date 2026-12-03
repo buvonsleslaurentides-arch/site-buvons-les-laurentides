@@ -13,9 +13,16 @@ export const SITE = {
 
 export const NAV_LINKS = [
   { to: '/producteurs', label: 'Découvrir' },
-  { to: '/evenements', label: 'Événements' },
   { to: '/passeport', label: 'Passeport' },
+  { to: '/evenements', label: 'Événements' },
   { to: '/buvette-mobile', label: 'Buvette' },
   { to: '/association', label: "L'association" },
+];
+
+/** Liens du pied de page (le menu + planificateur + contact). */
+export const FOOTER_LINKS = [
+  { to: '/', label: 'Accueil' },
+  { to: '/planifier', label: 'Planifier ma tournée' },
+  ...NAV_LINKS,
   { to: '/contact', label: 'Contact' },
 ];

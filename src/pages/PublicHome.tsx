@@ -8,10 +8,9 @@ import { ItineraryResponse, Producer } from '../types';
 import { useIsMobile } from '../hooks/useBreakpoint';
 import { supabase, SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 import { SiteHeader } from '../components/SiteHeader';
-import { FeaturedEventBanner } from '../components/FeaturedEventBanner';
 import { usePageTitle } from '../components/PageHero';
 
-function ProducersMapSection() {
+export function ProducersMapSection() {
   const [producers, setProducers] = useState<Producer[]>([]);
   const [loading, setLoading] = useState(true);
   const [centerOnMe, setCenterOnMe] = useState(false);
@@ -110,7 +109,7 @@ export function PublicHome() {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const isMobile = useIsMobile();
-  usePageTitle('');
+  usePageTitle('Planifier ma tournée');
 
   const handleSubmit = async (data: {
     days: Array<{ date: string; duration: 'half' | 'full' }>;
@@ -184,8 +183,6 @@ export function PublicHome() {
           </p>
         </div>
       </div>
-
-      <FeaturedEventBanner />
 
       {/* Main content */}
       <main className="max-w-7xl mx-auto px-4 lg:px-8 py-8 lg:py-14">

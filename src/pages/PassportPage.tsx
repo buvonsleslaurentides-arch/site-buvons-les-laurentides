@@ -83,7 +83,7 @@ export function PassportPage() {
               <a href="#carnet" className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-[#CF9163] hover:bg-[#9C4614] text-white font-display uppercase text-xl font-bold tracking-wide shadow-lg transition-colors">
                 Voir les {nb} brasseries <ArrowDown className="w-5 h-5" />
               </a>
-              <Link to="/" className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl border-2 border-[#F5EDE5]/60 hover:bg-[#F5EDE5] hover:text-[#536A58] font-display uppercase text-xl font-bold tracking-wide transition-colors">
+              <Link to="/planifier" className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl border-2 border-[#F5EDE5]/60 hover:bg-[#F5EDE5] hover:text-[#536A58] font-display uppercase text-xl font-bold tracking-wide transition-colors">
                 <Map className="w-5 h-5" /> Planifier ma tournée
               </Link>
             </div>
@@ -155,7 +155,7 @@ export function PassportPage() {
                 Notre guide te bâtit une tournée selon ton point de départ et ton temps. Active l'option
                 « Passeport » et elle ne te proposera que des brasseries participantes.
               </p>
-              <Link to="/" className="mt-6 inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-[#CF9163] hover:bg-[#9C4614] text-white font-display uppercase text-xl font-bold tracking-wide transition-colors">
+              <Link to="/planifier" className="mt-6 inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-[#CF9163] hover:bg-[#9C4614] text-white font-display uppercase text-xl font-bold tracking-wide transition-colors">
                 <Map className="w-5 h-5" /> Créer ma tournée
               </Link>
             </div>

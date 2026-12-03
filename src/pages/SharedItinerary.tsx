@@ -283,7 +283,7 @@ export function SharedItinerary() {
           <h1 className="text-2xl font-extrabold text-[#536A58] mb-2">Parcours introuvable</h1>
           <p className="text-gray-500 mb-6">{error}</p>
           <Link
-            to="/"
+            to="/planifier"
             className="inline-flex items-center gap-2 px-6 py-3 bg-[#536A58] text-white rounded-2xl font-bold hover:bg-[#4B5A43] transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -356,7 +356,7 @@ export function SharedItinerary() {
               Personnalisez votre itinéraire selon vos goûts et votre temps disponible.
             </p>
             <Link
-              to="/"
+              to="/planifier"
               className="inline-flex items-center gap-2 px-7 py-4 bg-[#536A58] hover:bg-[#4B5A43] text-white font-bold text-base rounded-2xl transition-all duration-200 shadow-lg hover:shadow-xl"
             >
               Créer mon parcours
@@ -364,29 +364,6 @@ export function SharedItinerary() {
           </div>
         </div>
       </main>
-
-      {/* Footer */}
-      <footer className="bg-[#536A58] mt-16 lg:mt-24">
-        <div className="max-w-7xl mx-auto px-4 lg:px-8 py-10 lg:py-14">
-          <div className="text-center mb-8">
-            <p className="text-white/90 text-lg lg:text-xl font-medium mb-2">
-              Découvrez les meilleurs producteurs des Laurentides
-            </p>
-            <p className="text-[#CF9163] font-bold text-base lg:text-lg">
-              Bière · Vin · Cidre · Spiritueux · Hydromels
-            </p>
-          </div>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 py-6 border-t border-white/10">
-            <span className="text-white/60 text-sm font-bold">Réalisé grâce au soutien de</span>
-            <a href="https://www.laurentides.com/" target="_blank" rel="noopener noreferrer" className="transition-opacity hover:opacity-70">
-              <img src="/Logo_LaurentidesFR_Noir.png" alt="Tourisme Laurentides" className="h-7 lg:h-9 brightness-0 invert opacity-80" />
-            </a>
-          </div>
-          <p className="text-sm text-center text-white/40 mt-4 font-medium">
-            Les horaires affichés sont indicatifs. Contactez les producteurs pour confirmer.
-          </p>
-        </div>
-      </footer>
     </div>
   );
 }

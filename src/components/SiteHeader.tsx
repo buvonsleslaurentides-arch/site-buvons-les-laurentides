@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Map } from 'lucide-react';
 import { NAV_LINKS } from '../lib/site';
 
 export function SiteHeader() {
@@ -35,6 +35,27 @@ export function SiteHeader() {
             ))}
           </nav>
 
+          <Link
+            to="/planifier"
+            className="hidden lg:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#CF9163] hover:bg-[#9C4614] text-white font-display uppercase tracking-wide text-[17px] font-bold shadow-md transition-colors whitespace-nowrap"
+          >
+            <Map className="w-4 h-4" /> Planifier ma tournée
+          </Link>
+
+          <div className="flex items-center gap-2 lg:hidden">
+          <Link
+            to="/planifier"
+            className="inline-flex sm:hidden items-center justify-center touch-target rounded-xl bg-[#CF9163] text-white"
+            aria-label="Planifier ma tournée"
+          >
+            <Map className="w-5 h-5" />
+          </Link>
+          <Link
+            to="/planifier"
+            className="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#CF9163] text-white font-display uppercase tracking-wide font-bold"
+          >
+            <Map className="w-4 h-4" /> Planifier
+          </Link>
           <button
             type="button"
             onClick={() => setOpen(o => !o)}
@@ -45,6 +66,7 @@ export function SiteHeader() {
           >
             {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
+          </div>
         </div>
       </div>
 
@@ -62,7 +84,7 @@ export function SiteHeader() {
                 Accueil
               </NavLink>
             </li>
-            {NAV_LINKS.map(link => (
+            {[...NAV_LINKS, { to: '/contact', label: 'Contact' }].map(link => (
               <li key={link.to}>
                 <NavLink
                   to={link.to}
@@ -74,6 +96,11 @@ export function SiteHeader() {
                 </NavLink>
               </li>
             ))}
+            <li className="pt-2">
+              <Link to="/planifier" className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-[#CF9163] text-white font-display uppercase tracking-wide text-lg font-bold">
+                <Map className="w-5 h-5" /> Planifier ma tournée
+              </Link>
+            </li>
           </ul>
         </nav>
       )}

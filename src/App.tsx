@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-route
 import { AuthProvider } from './contexts/AuthContext';
 import { ProtectedRoute } from './components/ProtectedRoute';
 import { PublicHome } from './pages/PublicHome';
+import { HomePage } from './pages/HomePage';
 import { ProducersListPublic } from './pages/ProducersListPublic';
 import { ProducerDetail } from './pages/ProducerDetail';
 import { ProducerRedirect } from './pages/ProducerRedirect';
@@ -42,7 +43,8 @@ function App() {
           <div className="flex-1">
             <Suspense fallback={<div className="min-h-screen" />}>
             <Routes>
-              <Route path="/" element={<PublicHome />} />
+              <Route path="/" element={<HomePage />} />
+              <Route path="/planifier" element={<PublicHome />} />
               <Route path="/producteurs" element={<ProducersListPublic />} />
               <Route path="/producteurs/:slug" element={<ProducerDetail />} />
               <Route path="/producteur/:slug" element={<ProducerDetail />} />

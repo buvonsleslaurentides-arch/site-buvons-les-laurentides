@@ -344,34 +344,6 @@ export function ProducerDetail() {
           </div>
         </div>
       </main>
-
-      <footer className="bg-[#536A58] border-t border-[#4B5A43] mt-24">
-        <div className="max-w-7xl mx-auto px-6 py-12">
-          <div className="text-center mb-8">
-            <p className="text-white/90 text-lg font-light mb-2">
-              Découvrez les meilleurs producteurs des Laurentides
-            </p>
-            <p className="text-[#CF9163] font-medium">
-              Bière • Vin • Cidre • Spiritueux • Hydromels
-            </p>
-          </div>
-
-          <div className="flex items-center justify-center gap-3 py-6 border-t border-white/10">
-            <span className="text-white/70 text-sm font-medium">Réalisé grâce au soutien de</span>
-            <a href="https://www.laurentides.com/" target="_blank" rel="noopener noreferrer" className="transition-opacity hover:opacity-70">
-              <img
-                src="/Logo_LaurentidesFR_Noir.png"
-                alt="Tourisme Laurentides"
-                className="h-8 brightness-0 invert opacity-80"
-              />
-            </a>
-          </div>
-
-          <p className="text-sm text-center text-white/60 mt-6">
-            Les horaires affichés sont indicatifs. Contactez les producteurs pour confirmer.
-          </p>
-        </div>
-      </footer>
     </div>
   );
 }
