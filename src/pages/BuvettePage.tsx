@@ -25,7 +25,18 @@ const ETAPES = [
   { titre: 'On arrive, on sert, on trinque', texte: 'Le jour J, la buvette débarque. Vos invités découvrent la région, un verre à la fois.' },
 ];
 
-const VUE = ['Festival Bière des Bois', 'Buvette éphémère à l\'Usine Rolland', 'Apéros de l\'Usine Rolland', 'Hors-piste', 'Marché des fêtes'];
+const VUE = [
+  'Festival Bière des Bois',
+  'Festival Brasse tes Laurentides',
+  'Festi-Bière Mont-Blanc',
+  'Fêtes de la Saint-Jean',
+  'Foires gourmandes de Lac-Supérieur',
+  'Parc national du Mont-Tremblant',
+  'CEPAC',
+  'Buvette éphémère à l\'Usine Rolland',
+  'Apéros de l\'Usine Rolland',
+  'Hors-piste',
+];
 
 const FAQ = [
   { q: 'Vous allez où, exactement?', r: 'Partout dans la région des Laurentides. La roulotte se déplace, le kiosque aussi. Écrivez-nous avec le lieu de votre événement et on regarde ça ensemble.' },
