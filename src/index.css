@@ -129,3 +129,31 @@
     background-position: center;
   }
 }
+
+/* Page Passeport : animations ludiques */
+@keyframes flotte {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  50% { transform: translateY(-12px) rotate(-2deg); }
+}
+@keyframes tampon {
+  0% { transform: scale(2.2) rotate(-25deg); opacity: 0; }
+  60% { transform: scale(0.9) rotate(-12deg); opacity: 1; }
+  100% { transform: scale(1) rotate(-12deg); opacity: 1; }
+}
+@keyframes defile {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes saute {
+  0%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-14px) rotate(-6deg); }
+  60% { transform: translateY(0) rotate(4deg); }
+}
+.anim-flotte { animation: flotte 6s ease-in-out infinite; }
+.anim-tampon { animation: tampon 0.45s cubic-bezier(.2,.8,.3,1.2) both; }
+.anim-defile { animation: defile 28s linear infinite; }
+.anim-saute { animation: saute 0.9s ease-in-out; }
+@media (prefers-reduced-motion: reduce) {
+  .anim-flotte, .anim-defile, .anim-saute { animation: none; }
+  .anim-tampon { animation-duration: 0.01s; }
+}
