@@ -1,0 +1,20 @@
+/** Coordonnées et liens du site — un seul endroit à modifier. */
+export const SITE = {
+  nom: 'Buvons les Laurentides',
+  slogan: 'Trinquons à notre région',
+  courriel: 'gestion@buvonsleslaurentides.com',
+  telephone: '819 323-7333',
+  adresse: '195, rue Brissette',
+  ville: 'Sainte-Agathe-des-Monts (Québec) J8C 3S4',
+  facebook: 'https://www.facebook.com/buvonsleslaurentides',
+  instagram: 'https://www.instagram.com/buvonsleslaurentides',
+  hashtag: '#BuvonsLesLaurentides',
+};
+
+export const NAV_LINKS = [
+  { to: '/producteurs', label: 'Découvrir' },
+  { to: '/evenements', label: 'Événements' },
+  { to: '/passeport', label: 'Passeport' },
+  { to: '/association', label: "L'association" },
+  { to: '/contact', label: 'Contact' },
+];
