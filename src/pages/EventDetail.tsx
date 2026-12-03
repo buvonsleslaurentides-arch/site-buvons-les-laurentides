@@ -63,7 +63,7 @@ export function EventDetail() {
         </div>
       )}
 
-      <PageHero titre={event.titre} sousTitre={event.sous_titre || undefined} image={img} />
+      <PageHero titre={event.titre} sousTitre={event.sous_titre || undefined} />
 
       <main className="max-w-5xl mx-auto px-4 lg:px-8 py-10 lg:py-14">
         <Link to="/evenements" className="inline-flex items-center gap-2 text-[#536A58] font-bold mb-6 hover:underline">
@@ -82,6 +82,11 @@ export function EventDetail() {
           </article>
 
           <aside className="bg-white rounded-3xl shadow-lg p-6 space-y-4 order-1 lg:order-2 lg:sticky lg:top-28">
+            {img && (
+              <a href={img} target="_blank" rel="noopener noreferrer" className="block -mx-2 -mt-2 mb-2">
+                <img src={img} alt={`Affiche : ${event.titre}`} className="w-full rounded-2xl shadow-md" />
+              </a>
+            )}
             {event.date_debut && (
               <p className="flex gap-3 text-[#3C3C3C]">
                 <CalendarDays className="w-5 h-5 text-[#CF9163] flex-shrink-0 mt-0.5" />

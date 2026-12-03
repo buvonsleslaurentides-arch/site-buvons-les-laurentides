@@ -13,7 +13,7 @@ export function EventCard({ event, past = false }: { event: SiteEvent; past?: bo
     >
       <div className="aspect-[16/9] bg-[#536A58] relative overflow-hidden">
         {img ? (
-          <img src={img} alt="" loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <img src={img} alt="" loading="lazy" className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
         ) : (
           <div className="w-full h-full flex items-center justify-center relative">
             <div aria-hidden="true" className="absolute inset-0 topo-sable opacity-20" />
