@@ -31,7 +31,8 @@ const FAQ = [
   { q: 'Vous allez où, exactement?', r: 'Partout dans la région des Laurentides. La roulotte se déplace, le kiosque aussi. Écrivez-nous avec le lieu de votre événement et on regarde ça ensemble.' },
   { q: 'Qu\'est-ce que vous servez?', r: 'Des produits de nos membres, producteurs des Laurentides : bières, cidres, vins, spiritueux et options sans alcool. La sélection s\'ajuste selon votre événement.' },
   { q: 'Mon événement est à l\'intérieur. C\'est possible?', r: 'Oui! C\'est exactement le rôle de notre formule kiosque et bar intérieur : salons, congrès, soirées thématiques, événements corporatifs.' },
-  { q: 'Il faut réserver longtemps d\'avance?', r: 'Plus tôt, c\'est mieux, surtout l\'été, quand la roulotte est très demandée. Envoyez votre demande dès que vous avez une date.' },
+  { q: 'Et le permis d\'alcool, comment ça fonctionne?', r: 'Chaque événement a sa propre démarche, selon son type. Dans la majorité des cas, on fonctionne avec un permis de réunion, délivré pour l\'événement. Comme ces démarches prennent un certain temps, mieux vaut nous écrire un peu d\'avance.' },
+  { q: 'Il faut réserver longtemps d\'avance?', r: 'Plus tôt, c\'est mieux : il faut prévoir le temps des démarches pour le permis d\'alcool, et l\'été, la roulotte est très demandée. Envoyez votre demande dès que vous avez une date.' },
   { q: 'Une demande, ça m\'engage à quoi?', r: 'À rien du tout. On vous contacte pour comprendre votre événement et vous proposer une formule. Ensuite, c\'est vous qui décidez.' },
 ];
 
