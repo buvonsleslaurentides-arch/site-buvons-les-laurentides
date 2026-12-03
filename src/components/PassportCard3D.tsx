@@ -1,10 +1,9 @@
 import { useState } from 'react';
 import { RotateCw } from 'lucide-react';
-import { SUPABASE_URL } from '../lib/supabase';
+import { IMAGES } from '../lib/images';
 
-const IMG = `${SUPABASE_URL}/storage/v1/object/public/event-images/site/`;
-export const PASSEPORT_RECTO = `${IMG}passeport-recto.jpg`;
-export const PASSEPORT_VERSO = `${IMG}passeport-verso.jpg`;
+const PASSEPORT_RECTO = IMAGES.passeportRecto;
+const PASSEPORT_VERSO = IMAGES.passeportVerso;
 
 /** La vraie carte Passeport, qui flotte et se retourne au clic. */
 export function PassportCard3D() {

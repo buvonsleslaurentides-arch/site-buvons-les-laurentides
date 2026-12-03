@@ -12,6 +12,7 @@ import { EventDetail } from './pages/EventDetail';
 import { PassportPage } from './pages/PassportPage';
 import { AssociationPage } from './pages/AssociationPage';
 import { ContactPage } from './pages/ContactPage';
+import { BuvettePage } from './pages/BuvettePage';
 import { SiteFooter } from './components/SiteFooter';
 import { ScrollToTop } from './components/ScrollToTop';
 
@@ -23,6 +24,7 @@ const ProducerForm = lazy(() => import('./pages/ProducerForm').then(m => ({ defa
 const StartingPointsAdmin = lazy(() => import('./pages/StartingPointsAdmin').then(m => ({ default: m.StartingPointsAdmin })));
 const EventsAdmin = lazy(() => import('./pages/EventsAdmin').then(m => ({ default: m.EventsAdmin })));
 const EventForm = lazy(() => import('./pages/EventForm').then(m => ({ default: m.EventForm })));
+const DemandesAdmin = lazy(() => import('./pages/DemandesAdmin').then(m => ({ default: m.DemandesAdmin })));
 const RegistrationsAdmin = lazy(() => import('./pages/RegistrationsAdmin').then(m => ({ default: m.RegistrationsAdmin })));
 
 function PublicFooter() {
@@ -51,6 +53,8 @@ function App() {
               <Route path="/passeport" element={<PassportPage />} />
               <Route path="/association" element={<AssociationPage />} />
               <Route path="/contact" element={<ContactPage />} />
+              <Route path="/buvette-mobile" element={<BuvettePage />} />
+              <Route path="/buvette" element={<Navigate to="/buvette-mobile" replace />} />
               <Route path="/admin/login" element={<AdminLogin />} />
               <Route path="/admin/reset-password" element={<ResetPassword />} />
               <Route
@@ -122,6 +126,14 @@ function App() {
                 element={
                   <ProtectedRoute>
                     <RegistrationsAdmin />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/admin/demandes"
+                element={
+                  <ProtectedRoute>
+                    <DemandesAdmin />
                   </ProtectedRoute>
                 }
               />

@@ -1,6 +1,7 @@
-import { ReactNode } from 'react';
+import { ReactNode, useEffect, useState } from 'react';
+import { supabase } from '../lib/supabase';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { Wine, LayoutDashboard, Users, LogOut, Home, MapPin, CalendarDays } from 'lucide-react';
+import { Wine, LayoutDashboard, Users, LogOut, Home, MapPin, CalendarDays, Truck } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 import { signOut } from '../lib/auth';
 
@@ -21,6 +22,12 @@ export function AdminLayout({ children }: AdminLayoutProps) {
       console.error('Erreur de déconnexion:', error);
     }
   };
+
+  const [nouvelles, setNouvelles] = useState(0);
+  useEffect(() => {
+    supabase.from('demandes').select('id', { count: 'exact', head: true }).eq('statut', 'nouvelle')
+      .then(({ count }) => setNouvelles(count || 0));
+  }, [location.pathname]);
 
   const isActive = (path: string) => location.pathname === path || (path !== '/admin/dashboard' && location.pathname.startsWith(path + '/'));
 
@@ -72,6 +79,21 @@ export function AdminLayout({ children }: AdminLayoutProps) {
           >
             <CalendarDays className="w-5 h-5" />
             Événements
+          </Link>
+
+          <Link
+            to="/admin/demandes"
+            className={`flex items-center gap-3 px-4 py-3 rounded-lg font-medium transition ${
+              isActive('/admin/demandes')
+                ? 'bg-[#6B9299]/10 text-[#6B9299]'
+                : 'text-gray-700 hover:bg-gray-50'
+            }`}
+          >
+            <Truck className="w-5 h-5" />
+            <span className="flex-1">Réservations buvette</span>
+            {nouvelles > 0 && (
+              <span className="min-w-[1.5rem] h-6 px-1.5 rounded-full bg-[#CF9163] text-white text-xs font-bold flex items-center justify-center">{nouvelles}</span>
+            )}
           </Link>
 
           <Link

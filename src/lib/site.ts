@@ -15,6 +15,7 @@ export const NAV_LINKS = [
   { to: '/producteurs', label: 'Découvrir' },
   { to: '/evenements', label: 'Événements' },
   { to: '/passeport', label: 'Passeport' },
+  { to: '/buvette-mobile', label: 'Buvette' },
   { to: '/association', label: "L'association" },
   { to: '/contact', label: 'Contact' },
 ];

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Truck, Handshake, Sparkles, Mail } from 'lucide-react';
 import { SiteHeader } from '../components/SiteHeader';
 import { PageHero, usePageTitle } from '../components/PageHero';
@@ -39,9 +40,9 @@ export function AssociationPage() {
               Notre buvette mobile se déplace dans les événements de la région pour faire découvrir les produits
               de nos membres. Vous organisez un événement? Écrivez-nous.
             </p>
-            <a href={`mailto:${SITE.courriel}?subject=${encodeURIComponent('Buvette mobile')}`} className="inline-block mt-4 font-bold text-[#9C4614] underline underline-offset-2">
-              Réserver la buvette
-            </a>
+            <Link to="/buvette-mobile" className="inline-block mt-4 font-bold text-[#9C4614] underline underline-offset-2">
+              Découvrir la buvette et la réserver
+            </Link>
           </div>
           <div className="bg-white rounded-3xl shadow-lg p-6 sm:p-8">
             <Sparkles className="w-9 h-9 text-[#CF9163] mb-3" />
