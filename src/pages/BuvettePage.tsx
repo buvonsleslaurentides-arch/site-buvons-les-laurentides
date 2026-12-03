@@ -34,7 +34,6 @@ const VUE = [
   'Parc national du Mont-Tremblant',
   'Buvette éphémère à l\'Usine Rolland',
   'Apéros de l\'Usine Rolland',
-  'Hors-piste',
 ];
 
 const FAQ = [
